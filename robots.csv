@@ -1,0 +1,5 @@
+id,name,model,status,battery_pct,temp_c,lat,lon,last_seen
+R1,AgNav-01,DX-200,online,82,41,12.9716,77.5946,2025-09-04T03:15:00Z
+R2,AgNav-02,DX-200,offline,57,38,12.9770,77.5900,2025-09-04T02:58:00Z
+R3,AgNav-03,DX-150,online,19,55,12.9690,77.6000,2025-09-04T03:16:00Z
+
